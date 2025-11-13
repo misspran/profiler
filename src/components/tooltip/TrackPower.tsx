@@ -190,7 +190,8 @@ class TooltipTrackPowerImpl extends React.PureComponent<Props> {
             power,
             'TrackPower--tooltip-power-kilowatt',
             'TrackPower--tooltip-power-watt',
-            'TrackPower--tooltip-power-milliwatt'
+            'TrackPower--tooltip-power-milliwatt',
+            'TrackPower--tooltip-power-microwatt'
           )}
           {this.maybeRenderForPreviewSelection(previewSelection)}
           {this._formatPowerValue(
